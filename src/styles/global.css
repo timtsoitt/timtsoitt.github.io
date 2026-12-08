@@ -439,12 +439,46 @@ h2 {
   background: #e8eff9;
   color: #233e63;
 }
+.prose .callout--green {
+  border-left-color: #64864d;
+  background: #eaf2e4;
+  color: #304b28;
+}
+.prose .callout--yellow {
+  border-left-color: #a47b00;
+  background: #fff5bf;
+  color: #4b3c15;
+}
+.prose .callout--yellow .callout-title {
+  color: #6b4e00;
+  text-wrap: balance;
+}
+.prose .callout--yellow a {
+  color: inherit;
+  text-decoration-color: currentColor;
+  outline-color: currentColor;
+}
+.prose .callout--yellow a:hover {
+  text-decoration-thickness: 2px;
+}
 .prose .callout-label {
   margin: 0 0 10px;
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 1.3px;
   text-transform: uppercase;
+}
+.prose .callout-title {
+  margin: 0 0 8px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.prose .callout-title .callout-label {
+  display: block;
+  margin: 0 0 6px;
+  font-size: 12px;
+  line-height: 1.4;
 }
 .prose .callout > :last-child {
   margin-bottom: 0;
